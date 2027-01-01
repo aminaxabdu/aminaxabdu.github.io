@@ -87,7 +87,6 @@ border-top: 1px solid #D8D8D8;
 }
 
 
-
 /* links */
 
 a {
@@ -213,7 +212,7 @@ list-style-type:"> ";
 
 margin-top: 0px;
 
-margin-left: 15px;
+margin-left: 30px;
 
 padding-left: 0px;
 
@@ -279,4 +278,42 @@ min-width: 125px;
 
 max-width: 200px;
 
+}
+
+
+/* About section: portrait beside biography */
+
+.about-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+.about-photo {
+    flex: 0 0 195px;
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 5px 0 0;
+    object-fit: cover;
+}
+
+.about-copy {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .about-layout {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .about-photo {
+        flex-basis: auto;
+        width: min(190px, 55vw);
+    }
 }
